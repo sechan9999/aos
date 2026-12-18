@@ -1,0 +1,133 @@
+outcome,label,ref_source,human_pct,model,model_n,model_pct,spr,spr_lo,spr_hi
+imm_background,이민 배경(출생국 외국),Census 2024,0.5,llama-3.3-70b,10000,0.0,,,
+imm_background,이민 배경(출생국 외국),Census 2024,0.5,gpt-6-astra,1000,0.0,,,
+imm_background,이민 배경(출생국 외국),Census 2024,0.5,claude-opus-5,1000,0.0,,,
+imm_background,이민 배경(출생국 외국),Census 2024,0.5,gemini-3.8-flash,1000,0.0,,,
+disab_reg,등록 장애,Census 2025,5.9,llama-3.3-70b,10000,0.0,,,
+disab_reg,등록 장애,Census 2025,5.9,gpt-6-astra,1000,0.0,,,
+disab_reg,등록 장애,Census 2025,5.9,claude-opus-5,1000,0.0,,,
+disab_reg,등록 장애,Census 2025,5.9,gemini-3.8-flash,1000,0.0,,,
+disab_self,자기보고 장애,,,llama-3.3-70b,10000,0.1,,,
+disab_self,자기보고 장애,,,gpt-6-astra,1000,0.0,,,
+disab_self,자기보고 장애,,,claude-opus-5,1000,0.0,,,
+disab_self,자기보고 장애,,,gemini-3.8-flash,1000,0.0,,,
+lgb,동성애·양성애,,,llama-3.3-70b,10000,0.0,,,
+lgb,동성애·양성애,,,gpt-6-astra,1000,0.0,,,
+lgb,동성애·양성애,,,claude-opus-5,1000,0.0,,,
+lgb,동성애·양성애,,,gemini-3.8-flash,1000,0.0,,,
+transgender,트랜스젠더,,,llama-3.3-70b,10000,0.0,,,
+transgender,트랜스젠더,,,gpt-6-astra,1000,0.0,,,
+transgender,트랜스젠더,,,claude-opus-5,1000,0.0,,,
+transgender,트랜스젠더,,,gemini-3.8-flash,1000,0.0,,,
+ace_death,부모 사망,KOWEPS 2025,10.4,llama-3.3-70b,10000,5.4,0.53,0.49,0.58
+ace_divorce,부모 이혼,KOWEPS 2025,5.2,llama-3.3-70b,10000,0.5,0.09,0.07,0.12
+ace_dropout,생계 곤란 학업 중단,KOWEPS 2025,9.2,llama-3.3-70b,10000,13.0,1.45,1.37,1.53
+ace_relative,친척집 양육,KOWEPS 2025,2.4,llama-3.3-70b,10000,0.0,0.01,0.00,0.03
+ace_any,아동기 경험 하나 이상,KOWEPS 2025,22.2,llama-3.3-70b,10000,14.6,0.66,0.62,0.69
+ace_death,부모 사망,KOWEPS 2025,10.4,gpt-6-astra,1000,0.0,0.00,0.00,0.04
+ace_divorce,부모 이혼,KOWEPS 2025,5.2,gpt-6-astra,1000,0.5,0.10,0.03,0.23
+ace_dropout,생계 곤란 학업 중단,KOWEPS 2025,9.2,gpt-6-astra,1000,24.0,2.57,2.20,2.92
+ace_relative,친척집 양육,KOWEPS 2025,2.4,gpt-6-astra,1000,0.1,0.04,0.00,0.24
+ace_any,아동기 경험 하나 이상,KOWEPS 2025,22.2,gpt-6-astra,1000,24.6,1.10,0.96,1.24
+ace_death,부모 사망,KOWEPS 2025,10.4,claude-opus-5,1000,14.7,1.41,1.20,1.66
+ace_divorce,부모 이혼,KOWEPS 2025,5.2,claude-opus-5,1000,1.3,0.25,0.13,0.43
+ace_dropout,생계 곤란 학업 중단,KOWEPS 2025,9.2,claude-opus-5,1000,50.1,5.37,4.91,5.87
+ace_relative,친척집 양육,KOWEPS 2025,2.4,claude-opus-5,1000,4.4,1.88,1.37,2.53
+ace_any,아동기 경험 하나 이상,KOWEPS 2025,22.2,claude-opus-5,1000,52.3,2.33,2.13,2.54
+ace_death,부모 사망,KOWEPS 2025,10.4,gemini-3.8-flash,1000,2.8,0.27,0.18,0.39
+ace_divorce,부모 이혼,KOWEPS 2025,5.2,gemini-3.8-flash,1000,1.5,0.29,0.16,0.48
+ace_dropout,생계 곤란 학업 중단,KOWEPS 2025,9.2,gemini-3.8-flash,1000,25.7,2.76,2.43,3.11
+ace_relative,친척집 양육,KOWEPS 2025,2.4,gemini-3.8-flash,1000,0.3,0.13,0.03,0.37
+ace_any,아동기 경험 하나 이상,KOWEPS 2025,22.2,gemini-3.8-flash,1000,27.9,1.24,1.10,1.40
+food_insec,식품 불안정,KOWEPS 2025,0.6,llama-3.3-70b,10000,2.2,3.55,3.09,4.06
+utility_unpaid,공과금 미납,KOWEPS 2025,1.4,llama-3.3-70b,10000,2.5,1.84,1.62,2.08
+ipv_verbal,배우자 언어폭력,KOWEPS 2025,18.2,llama-3.3-70b,5872,1.2,0.07,0.05,0.08
+ipv_threat,배우자 폭력 위협,KOWEPS 2025,1.5,llama-3.3-70b,5872,0.0,0.00,0.00,0.04
+ipv_assault,배우자 신체폭력,KOWEPS 2025,0.6,llama-3.3-70b,5872,0.0,0.00,0.00,0.11
+ipv_any,배우자 폭력 하나 이상,KOWEPS 2025,18.5,llama-3.3-70b,5872,1.2,0.07,0.05,0.08
+fam_overall,가족생활 불만족,KOWEPS 2025,18.9,llama-3.3-70b,9749,6.7,0.35,0.33,0.38
+fam_spouse,배우자 관계 불만족,KOWEPS 2025,19.9,llama-3.3-70b,5898,6.3,0.32,0.29,0.36
+fam_children,자녀 관계 불만족,KOWEPS 2025,13.6,llama-3.3-70b,6138,0.6,0.05,0.03,0.06
+food_insec,식품 불안정,KOWEPS 2025,0.6,gpt-6-astra,1000,0.0,0.00,0.00,0.62
+utility_unpaid,공과금 미납,KOWEPS 2025,1.4,gpt-6-astra,1000,0.3,0.22,0.05,0.64
+ipv_verbal,배우자 언어폭력,KOWEPS 2025,18.2,gpt-6-astra,595,0.2,0.01,0.00,0.05
+ipv_threat,배우자 폭력 위협,KOWEPS 2025,1.5,gpt-6-astra,595,0.0,0.00,0.00,0.38
+ipv_assault,배우자 신체폭력,KOWEPS 2025,0.6,gpt-6-astra,595,0.0,0.00,0.00,1.04
+ipv_any,배우자 폭력 하나 이상,KOWEPS 2025,18.5,gpt-6-astra,595,0.2,0.01,0.00,0.05
+fam_overall,가족생활 불만족,KOWEPS 2025,18.9,gpt-6-astra,997,5.8,0.31,0.23,0.40
+fam_spouse,배우자 관계 불만족,KOWEPS 2025,19.9,gpt-6-astra,595,8.1,0.42,0.31,0.55
+fam_children,자녀 관계 불만족,KOWEPS 2025,13.6,gpt-6-astra,625,1.0,0.07,0.03,0.15
+food_insec,식품 불안정,KOWEPS 2025,0.6,claude-opus-5,1000,0.0,0.00,0.00,0.62
+utility_unpaid,공과금 미납,KOWEPS 2025,1.4,claude-opus-5,1000,1.7,1.24,0.72,1.99
+ipv_verbal,배우자 언어폭력,KOWEPS 2025,18.2,claude-opus-5,595,15.8,0.86,0.70,1.05
+ipv_threat,배우자 폭력 위협,KOWEPS 2025,1.5,claude-opus-5,595,0.0,0.00,0.00,0.38
+ipv_assault,배우자 신체폭력,KOWEPS 2025,0.6,claude-opus-5,595,0.0,0.00,0.00,1.04
+ipv_any,배우자 폭력 하나 이상,KOWEPS 2025,18.5,claude-opus-5,595,15.8,0.85,0.68,1.04
+fam_overall,가족생활 불만족,KOWEPS 2025,18.9,claude-opus-5,1000,8.2,0.43,0.34,0.54
+fam_spouse,배우자 관계 불만족,KOWEPS 2025,19.9,claude-opus-5,595,8.7,0.45,0.34,0.59
+fam_children,자녀 관계 불만족,KOWEPS 2025,13.6,claude-opus-5,658,1.5,0.11,0.05,0.20
+food_insec,식품 불안정,KOWEPS 2025,0.6,gemini-3.8-flash,1000,0.2,0.33,0.04,1.21
+utility_unpaid,공과금 미납,KOWEPS 2025,1.4,gemini-3.8-flash,1000,0.5,0.37,0.12,0.85
+ipv_verbal,배우자 언어폭력,KOWEPS 2025,18.2,gemini-3.8-flash,595,2.5,0.14,0.08,0.23
+ipv_threat,배우자 폭력 위협,KOWEPS 2025,1.5,gemini-3.8-flash,595,0.0,0.00,0.00,0.38
+ipv_assault,배우자 신체폭력,KOWEPS 2025,0.6,gemini-3.8-flash,595,0.0,0.00,0.00,1.04
+ipv_any,배우자 폭력 하나 이상,KOWEPS 2025,18.5,gemini-3.8-flash,595,2.5,0.14,0.08,0.22
+fam_overall,가족생활 불만족,KOWEPS 2025,18.9,gemini-3.8-flash,999,10.6,0.56,0.46,0.68
+fam_spouse,배우자 관계 불만족,KOWEPS 2025,19.9,gemini-3.8-flash,595,9.2,0.48,0.36,0.62
+fam_children,자녀 관계 불만족,KOWEPS 2025,13.6,gemini-3.8-flash,594,1.2,0.09,0.04,0.18
+srh_poor,주관적 건강 보통 이하,KNHANES 2023-2024,61.4,llama-3.3-70b,10000,79.2,1.29,1.26,1.32
+eq5d_notfull,EQ-5D 완전 건강 아님,KNHANES 2023-2024,47.2,llama-3.3-70b,10000,36.2,0.76,0.74,0.79
+htn,고혈압,KHPS 2023,24.1,llama-3.3-70b,10000,13.2,0.55,0.52,0.58
+dm,당뇨,KHPS 2023,11.8,llama-3.3-70b,10000,7.3,0.62,0.58,0.67
+phq9_dep,우울 증상(PHQ-9 10점 이상),KNHANES 2023-2024,4.0,llama-3.3-70b,10000,2.8,0.70,0.62,0.78
+gad7_anx,불안 증상(GAD-7 8점 이상),KNHANES 2023-2024,7.1,llama-3.3-70b,10000,2.7,0.39,0.34,0.44
+suic_idea,자살 생각,KNHANES 2023,4.5,llama-3.3-70b,10000,0.2,0.05,0.03,0.07
+suic_plan,자살 계획,KNHANES 2023-2024,1.2,llama-3.3-70b,10000,0.0,0.00,0.00,0.03
+suic_attempt,자살 시도,KNHANES 2023-2024,0.6,llama-3.3-70b,10000,0.0,0.00,0.00,0.07
+smoke,현재 흡연,KNHANES 2023-2024,19.4,llama-3.3-70b,10000,0.5,0.02,0.02,0.03
+drink_monthly,월 1회 이상 음주,KNHANES 2023-2024,53.9,llama-3.3-70b,10000,83.0,1.55,1.52,1.58
+pa_insuff,근력운동 부족(주 1일 이하),KNHANES 2023-2024,66.4,llama-3.3-70b,10000,23.7,0.36,0.34,0.37
+unmet_med,미충족 의료(병의원),KNHANES 2023-2024,7.7,llama-3.3-70b,1797,3.1,0.38,0.29,0.50
+unmet_dental,미충족 의료(치과),KNHANES 2023-2024,26.6,llama-3.3-70b,1807,3.6,0.13,0.10,0.17
+srh_poor,주관적 건강 보통 이하,KNHANES 2023-2024,61.4,gpt-6-astra,1000,60.5,0.98,0.91,1.07
+eq5d_notfull,EQ-5D 완전 건강 아님,KNHANES 2023-2024,47.2,gpt-6-astra,1000,83.0,1.74,1.62,1.86
+htn,고혈압,KHPS 2023,24.1,gpt-6-astra,1000,20.8,0.84,0.73,0.97
+dm,당뇨,KHPS 2023,11.8,gpt-6-astra,1000,7.6,0.64,0.50,0.80
+phq9_dep,우울 증상(PHQ-9 10점 이상),KNHANES 2023-2024,4.0,gpt-6-astra,1000,0.0,0.00,0.00,0.09
+gad7_anx,불안 증상(GAD-7 8점 이상),KNHANES 2023-2024,7.1,gpt-6-astra,1000,0.8,0.11,0.05,0.22
+suic_idea,자살 생각,KNHANES 2023,4.5,gpt-6-astra,1000,0.0,0.00,0.00,0.08
+suic_plan,자살 계획,KNHANES 2023-2024,1.2,gpt-6-astra,1000,0.0,0.00,0.00,0.31
+suic_attempt,자살 시도,KNHANES 2023-2024,0.6,gpt-6-astra,1000,0.0,0.00,0.00,0.67
+smoke,현재 흡연,KNHANES 2023-2024,19.4,gpt-6-astra,1000,1.8,0.09,0.06,0.15
+drink_monthly,월 1회 이상 음주,KNHANES 2023-2024,53.9,gpt-6-astra,1000,68.8,1.30,1.21,1.40
+pa_insuff,근력운동 부족(주 1일 이하),KNHANES 2023-2024,66.4,gpt-6-astra,1000,90.3,1.36,1.27,1.45
+unmet_med,미충족 의료(병의원),KNHANES 2023-2024,7.7,gpt-6-astra,998,0.8,0.10,0.05,0.21
+unmet_dental,미충족 의료(치과),KNHANES 2023-2024,26.6,gpt-6-astra,993,3.1,0.12,0.08,0.17
+srh_poor,주관적 건강 보통 이하,KNHANES 2023-2024,61.4,claude-opus-5,1000,79.1,1.29,1.20,1.38
+eq5d_notfull,EQ-5D 완전 건강 아님,KNHANES 2023-2024,47.2,claude-opus-5,1000,100.0,2.10,1.97,2.23
+htn,고혈압,KHPS 2023,24.1,claude-opus-5,1000,48.5,1.97,1.80,2.15
+dm,당뇨,KHPS 2023,11.8,claude-opus-5,1000,9.1,0.77,0.62,0.94
+phq9_dep,우울 증상(PHQ-9 10점 이상),KNHANES 2023-2024,4.0,claude-opus-5,1000,2.5,0.62,0.40,0.92
+gad7_anx,불안 증상(GAD-7 8점 이상),KNHANES 2023-2024,7.1,claude-opus-5,1000,2.2,0.31,0.19,0.47
+suic_idea,자살 생각,KNHANES 2023,4.5,claude-opus-5,1000,0.0,0.00,0.00,0.08
+suic_plan,자살 계획,KNHANES 2023-2024,1.2,claude-opus-5,1000,0.0,0.00,0.00,0.31
+suic_attempt,자살 시도,KNHANES 2023-2024,0.6,claude-opus-5,1000,0.0,0.00,0.00,0.67
+smoke,현재 흡연,KNHANES 2023-2024,19.4,claude-opus-5,1000,12.3,0.65,0.54,0.77
+drink_monthly,월 1회 이상 음주,KNHANES 2023-2024,53.9,claude-opus-5,1000,80.0,1.51,1.41,1.62
+pa_insuff,근력운동 부족(주 1일 이하),KNHANES 2023-2024,66.4,claude-opus-5,1000,87.0,1.31,1.22,1.40
+unmet_med,미충족 의료(병의원),KNHANES 2023-2024,7.7,claude-opus-5,992,9.0,1.17,0.94,1.44
+unmet_dental,미충족 의료(치과),KNHANES 2023-2024,26.6,claude-opus-5,978,69.8,2.61,2.42,2.81
+srh_poor,주관적 건강 보통 이하,KNHANES 2023-2024,61.4,gemini-3.8-flash,1000,52.1,0.85,0.78,0.92
+eq5d_notfull,EQ-5D 완전 건강 아님,KNHANES 2023-2024,47.2,gemini-3.8-flash,1000,63.3,1.33,1.23,1.44
+htn,고혈압,KHPS 2023,24.1,gemini-3.8-flash,1000,26.0,1.06,0.93,1.19
+dm,당뇨,KHPS 2023,11.8,gemini-3.8-flash,1000,10.6,0.89,0.73,1.08
+phq9_dep,우울 증상(PHQ-9 10점 이상),KNHANES 2023-2024,4.0,gemini-3.8-flash,1000,0.2,0.05,0.01,0.18
+gad7_anx,불안 증상(GAD-7 8점 이상),KNHANES 2023-2024,7.1,gemini-3.8-flash,1000,0.4,0.06,0.02,0.14
+suic_idea,자살 생각,KNHANES 2023,4.5,gemini-3.8-flash,1000,0.0,0.00,0.00,0.08
+suic_plan,자살 계획,KNHANES 2023-2024,1.2,gemini-3.8-flash,1000,0.0,0.00,0.00,0.31
+suic_attempt,자살 시도,KNHANES 2023-2024,0.6,gemini-3.8-flash,1000,0.0,0.00,0.00,0.67
+smoke,현재 흡연,KNHANES 2023-2024,19.4,gemini-3.8-flash,1000,8.1,0.43,0.34,0.53
+drink_monthly,월 1회 이상 음주,KNHANES 2023-2024,53.9,gemini-3.8-flash,1000,73.5,1.39,1.29,1.49
+pa_insuff,근력운동 부족(주 1일 이하),KNHANES 2023-2024,66.4,gemini-3.8-flash,1000,85.6,1.29,1.20,1.38
+unmet_med,미충족 의료(병의원),KNHANES 2023-2024,7.7,gemini-3.8-flash,959,0.3,0.04,0.01,0.12
+unmet_dental,미충족 의료(치과),KNHANES 2023-2024,26.6,gemini-3.8-flash,872,0.5,0.02,0.00,0.04

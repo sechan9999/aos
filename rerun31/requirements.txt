@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+openai>=1.40
+datasets        # 실제 페르소나 내려받기에만 필요
+pyarrow
+pytest
